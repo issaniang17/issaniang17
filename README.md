@@ -76,10 +76,12 @@ REST API
 
 Full Stack Development 🚀
 
-## 📫 Contact
+## 🤝 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)](https://issa-portfolio-two.vercel.app/)
+I'm always interested in discussing web development, React, software architecture, and Full Stack development.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Issa%20Niang-0077B5?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/issa-niang-82435725b)
+- 🌐 Portfolio: [Portfolio](https://issa-portfolio-two.vercel.app/)
 
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:niangissa705@gmail.com)
+- 💼 LinkedIn: [LinkedIn](www.linkedin.com/in/issa-niang-82435725b)
+
+- 📧 Email: [Email](mailto:niangissa705@gmail.com)
