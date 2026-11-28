@@ -24,9 +24,10 @@ Je me spécialise actuellement en React tout en développant mes compétences ba
 - React
 - Tailwind CSS
 
-### Back-End (en apprentissage)
-- Python
-- Django
+### Back-End 
+- NodeJS
+- NestJS (en apprentissage)
+- Django (en apprentissage)
 - API REST
 
 ### Outils
