@@ -26,7 +26,7 @@ Je me spécialise actuellement en React tout en développant mes compétences ba
 
 ### Back-End
 - NodeJS
-- NestJS
+- NestJS (en apprentissage)
 - ExpressJS
 - API REST
 
