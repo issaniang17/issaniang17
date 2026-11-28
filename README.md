@@ -1,20 +1,20 @@
-# Hi there 👋 I'm Issa Niang
+# Salut 👋 Je suis Issa Niang
 
-## Front-End Developer | Future Full Stack Developer
+## Développeur Front-End | Futur Développeur Full Stack
 
-I enjoy building modern web applications that combine clean design, performance, and user experience.
+J’aime créer des applications web modernes qui allient design épuré, performances et expérience utilisateur.
 
-I'm currently specializing in React while expanding my backend skills with Django to become a Full Stack Developer.
+Je me spécialise actuellement en React tout en développant mes compétences backend avec Django pour devenir développeur Full Stack.
 
-## 🚀 Current Focus
+## 🎯 Objectifs actuels
 
-- Building real-world React applications
-- Learning backend development with Django
-- Improving software architecture skills
-- Designing scalable UI with Design Systems
-- Writing clean and maintainable code
+- Créer des applications React concrètes
+- Apprendre le développement backend avec Django
+- Améliorer mes compétences en architecture logicielle
+- Concevoir des interfaces utilisateur évolutives avec des systèmes de design
+- Écrire du code propre et maintenable
 
-## 🛠 Tech Stack
+## 🛠️ Stack technique
 
 ### Front-End
 - HTML
@@ -24,64 +24,64 @@ I'm currently specializing in React while expanding my backend skills with Djang
 - React
 - Tailwind CSS
 
-### Back-End (Learning)
+### Back-End (en apprentissage)
 - Python
 - Django
-- REST APIs
+- API REST
 
-### Tools
+### Outils
 - Git
 - GitHub
 - Figma
 - VS Code
 
-## 📚 Currently Working On
+## 🚀 Projet actuel
 
-🏥 MediRdv
+### MediRdv
 
-A medical appointment booking platform built with React.
-The project focuses on:
+Une plateforme de réservation de rendez-vous médicaux développée avec React.
+Le projet met l’accent sur :
 
-- reusable components
-- scalable architecture
-- responsive UI
-- accessibility
-- modern UX
+- les composants réutilisables
+- une architecture évolutive
+- une interface responsive
+- l'accessibilité
+- une expérience utilisateur moderne
 
-## 🌱 My Learning Journey
+## 🧑‍💻 Mon parcours d’apprentissage
 
-2025 → JavaScript
+2025 ─▶ JavaScript
 
-↓
+→
 
 React
 
-↓
+→
 
 TypeScript
 
-↓
+→
 
-Advanced React
+React avancé
 
-↓
+→
 
 Django
 
-↓
+→
 
-REST API
+API REST
 
-↓
+→
 
-Full Stack Development 🚀
+Développement Full Stack 🚀
 
-## 🤝 Let's Connect
+## 🤝 Restons en contact
 
-I'm always interested in discussing web development, React, software architecture, and Full Stack development.
+Je suis toujours ouvert aux discussions sur le développement web, React, l’architecture logicielle et le développement Full Stack.
 
-- 🌐 Portfolio: [Portfolio](https://issa-portfolio-two.vercel.app/)
+- 🌐 Portfolio : [Portfolio](https://issa-portfolio-two.vercel.app/)
 
-- 💼 LinkedIn: [LinkedIn](www.linkedin.com/in/issa-niang-82435725b)
+- 💼 LinkedIn : [LinkedIn](https://www.linkedin.com/in/issa-niang-82435725b/)
 
-- 📧 Email: [Email](mailto:niangissa705@gmail.com)
+- 📧 E-mail : [E-mail](mailto:niangissa705@gmail.com)
