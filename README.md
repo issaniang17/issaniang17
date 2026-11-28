@@ -4,7 +4,7 @@
 
 J’aime créer des applications web modernes qui allient design épuré, performances et expérience utilisateur.
 
-Je me spécialise actuellement en React tout en développant mes compétences backend avec Django pour devenir développeur Full Stack.
+Je me spécialise actuellement en React tout en développant mes compétences backend avec NodeJS et NestJs.
 
 ## 🎯 Objectifs actuels
 
