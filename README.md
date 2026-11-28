@@ -1,6 +1,6 @@
 # Salut 👋 Je suis Issa Niang
 
-## Développeur Front-End | Futur Développeur Full Stack
+## Développeur Full Stack
 
 J’aime créer des applications web modernes qui allient design épuré, performances et expérience utilisateur.
 
@@ -24,10 +24,9 @@ Je me spécialise actuellement en React tout en développant mes compétences ba
 - React
 - Tailwind CSS
 
-### Back-End
-- NodeJS
-- NestJS (en apprentissage)
-- ExpressJS
+### Back-End (en apprentissage)
+- Python
+- Django
 - API REST
 
 ### Outils
